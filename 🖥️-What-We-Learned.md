@@ -1,4 +1,4 @@
-## 🖥️ What We Learned
+## 🖥️ Today I Learned
 
 ### 🌱 도학태
 
